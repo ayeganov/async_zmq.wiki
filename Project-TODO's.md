@@ -1,3 +1,5 @@
 * Unit tests
-* ~~Add support for coroutines as callbacks~~
-* Add support for other transports that ZMQ supports
+* ~~Support for coroutines as callbacks~~
+* Support for other transports that ZMQ supports (currently only IPC is supported)
+* Examples of usage of other socket types
+* Support for all zmq socket types
